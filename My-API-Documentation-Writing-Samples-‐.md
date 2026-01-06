@@ -30,4 +30,7 @@ As a developer using thge Stripe API you can:
 ### Balance
 You can use the balance request to find out what the amount on a credit card...
 
+GET operation is possible only for this request!
+End- point for this operation : 
 
+`{{baseUrl}}/v1/balance`
