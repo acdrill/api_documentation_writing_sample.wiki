@@ -35,6 +35,7 @@ End- point for this operation :
 
 `{{baseUrl}}/v1/balance`
 
+#### Responses
 Responses return standard codes.
 
 Response Code `200: OK`
@@ -75,4 +76,11 @@ Response Code `200: OK`
         `]`
     `}`
 `}`
+
+#### Parameters:
+
+`parameter1` - This is when you should use it; type; optional/required; do we have prefixed values; enter an example
+
+
+
 
