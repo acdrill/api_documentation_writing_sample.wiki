@@ -27,5 +27,7 @@ As a developer using thge Stripe API you can:
  - Balance Transactions
  - etc
 
+### Balance
+You can use the balance request to find out what the amount on a credit card...
 
 
