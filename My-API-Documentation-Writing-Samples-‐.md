@@ -34,3 +34,45 @@ You can use the balance request to find out what the amount on a credit card...
 End- point for this operation : 
 
 `{{baseUrl}}/v1/balance`
+
+Responses return standard codes.
+
+Response Code `200: OK`
+
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "sgd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "sgd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"refund_and_dispute_prefunding": {`
+        `"available": [`
+            `{`
+                `"amount": 0,`
+                `"currency": "sgd"`
+            `}`
+        `],`
+        `"pending": [`
+            `{`
+                `"amount": 0,`
+                `"currency": "sgd"`
+            `}`
+        `]`
+    `}`
+`}`
+
